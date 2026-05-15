@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Plano de Aula - Ciências</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">🧪 Marabá Edu</div>
+            <nav>
+                <button onclick="showSection('inicio')">🏠 Início</button>
+                <button onclick="showSection('gerador')">📝 Criar Plano</button>
+                <button onclick="showSection('historico')">📚 Histórico</button>
+            </nav>
+            <button id="theme-toggle">🌓 Alternar Tema</button>
+        </aside>
+
+        <main class="content">
+            <section id="inicio" class="active">
+                <div class="hero-card">
+                    <h1>Gerador Inteligente de Plano de Aula</h1>
+                    <p>Planejamento pedagógico alinhado à BNCC e aos planos de curso de Ciências.</p>
+                    <button class="btn-primary" onclick="showSection('gerador')">Começar Agora</button>
+                </div>
+            </section>
+
+            <section id="gerador">
+                <div class="progress-bar"><div id="progress" style="width: 10%;"></div></div>
+                <div class="card glass">
+                    <form id="plan-form">
+                        <div class="form-grid">
+                            <select id="select-serie" required>
+                                <option value="">Selecione a Série</option>
+                                <option value="6">6º Ano</option>
+                                <option value="7">7º Ano</option>
+                                <option value="8">8º Ano</option>
+                                <option value="9">9º Ano</option>
+                            </select>
+                            <select id="select-bimestre" disabled><option value="">Bimestre</option></select>
+                            <select id="select-unidade" disabled><option value="">Unidade Temática</option></select>
+                            <select id="select-objeto" disabled><option value="">Objeto de Conhecimento</option></select>
+                        </div>
+                        <textarea id="metodologia-sugerida" placeholder="Metodologia Sugerida" readonly></textarea>
+                        <button type="submit" class="btn-success">Gerar Plano Completo</button>
+                    </form>
+                </div>
+            </section>
+            
+            <div id="resultado-plano" class="hidden"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

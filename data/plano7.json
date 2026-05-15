@@ -1,0 +1,20 @@
+{
+  "serie": "7º Ano",
+  "bimestres": [
+    {
+      "bimestre": "1º Bimestre",
+      "unidades": [
+        {
+          "nome": "Terra e Universo",
+          "objetos": [
+            {
+              "nome": "O ar e o meio que vivemos. Composição do ar. Camada de Ozônio.",
+              "habilidades": ["(EF07C103MB)", "(EF07CI12)", "(EF07C114)", "(EF07CO01)"],
+              "metodologias": "Plugada: Pesquisa digital organizada em matrizes. Desplugada: Lista organizada relacionando componentes da atmosfera ao cotidiano."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

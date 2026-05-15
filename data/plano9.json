@@ -1,0 +1,20 @@
+{
+  "serie": "9º Ano",
+  "bimestres": [
+    {
+      "bimestre": "1º Bimestre",
+      "unidades": [
+        {
+          "nome": "Terra e Universo",
+          "objetos": [
+            {
+              "nome": "Composição, estrutura e localização do Sistema Solar",
+              "habilidades": ["(EF09CI14)", "(EF09CI15)", "(EF09CO01)"],
+              "metodologias": "Plugada: Mapas digitais usando grafos. Desplugada: Cartões representando astros em árvore hierárquica."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

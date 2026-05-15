@@ -1,0 +1,25 @@
+{
+  "serie": "6º Ano",
+  "bimestres": [
+    {
+      "bimestre": "1º Bimestre",
+      "unidades": [
+        {
+          "nome": "Terra e Universo",
+          "objetos": [
+            {
+              "nome": "Universo. Forma, estrutura e movimentos da Terra.",
+              "habilidades": ["(EF06CI01MB)", "(EF06CI11)", "(EF06CO01)", "(EF06CO04)"],
+              "metodologias": "Plugada: Utilizar apresentações digitais ou mapas conceituais. Desplugada: Classificar manualmente imagens de astros."
+            },
+            {
+              "nome": "Forma e movimentos da Terra",
+              "habilidades": ["(EF06CI13)"],
+              "metodologias": "Plugada: Simuladores de órbita. Desplugada: Modelagem com bolas de isopor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

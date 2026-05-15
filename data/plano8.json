@@ -1,0 +1,20 @@
+{
+  "serie": "8º Ano",
+  "bimestres": [
+    {
+      "bimestre": "1º Bimestre",
+      "unidades": [
+        {
+          "nome": "Terra e Universo",
+          "objetos": [
+            {
+              "nome": "Conhecendo o Universo",
+              "habilidades": ["(EF08C101MB)", "(EF08C112)", "(EF08CI13)", "(EF08CO03)"],
+              "metodologias": "Plugada: Criar listas digitais no Scratch com componentes do universo. Desplugada: Organizar cartões com planetas e galáxias."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
